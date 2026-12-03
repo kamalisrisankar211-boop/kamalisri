@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kamalisri | Website Creator</title>
+<meta name="description" content="I create clean, fast websites for businesses and individuals.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#09090a; --surface:#131315; --line:#26262a;
+  --text:#f2efe9; --muted:#9b9a96; --gold:#d4af37;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-serif;line-height:1.7;font-size:16px}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+h1,h2,h3{font-family:'Playfair Display',serif;font-weight:700;line-height:1.15}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:12px}
+.lead{color:var(--muted);max-width:56ch;margin-bottom:48px}
+
+nav{position:sticky;top:0;z-index:10;background:rgba(9,9,10,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+nav .logo{font-family:'Playfair Display',serif;font-size:1.2rem}
+nav ul{display:flex;gap:24px;list-style:none;font-size:.92rem;color:var(--muted)}
+nav ul a:hover{color:var(--gold)}
+
+.hero{min-height:88vh;display:flex;align-items:center}
+.hero h1{font-size:clamp(2.6rem,8vw,5.2rem);max-width:14ch;margin-bottom:24px}
+.hero p{color:var(--muted);font-size:1.15rem;max-width:46ch;margin-bottom:36px}
+.btn{display:inline-block;padding:14px 32px;border:1px solid var(--gold);color:var(--gold);border-radius:2px;font-weight:500;transition:.25s}
+.btn:hover{background:var(--gold);color:#09090a;box-shadow:0 0 28px rgba(212,175,55,.35)}
+.btn.solid{background:var(--gold);color:#09090a}
+.hero .btn+.btn{margin-left:12px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);padding:28px;border-radius:4px}
+.card h3{font-size:1.2rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.95rem}
+
+.work .shot{aspect-ratio:16/10;background:#1b1b1e;border:1px dashed var(--line);display:grid;place-items:center;color:var(--muted);font-size:.85rem;margin-bottom:16px;border-radius:2px;overflow:hidden}
+.work .shot img{width:100%;height:100%;object-fit:cover}
+.work a.link{color:var(--gold);font-size:.92rem}
+
+.steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+.steps li{counter-increment:s;border-top:2px solid var(--gold);padding-top:16px}
+.steps li::before{content:counter(s);font-family:'Playfair Display',serif;color:var(--gold);font-size:1.6rem;display:block}
+.steps h3{font-size:1.1rem;margin:4px 0}
+.steps p{color:var(--muted);font-size:.93rem}
+
+.contact{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.contact-list{display:grid;grid-template-columns:minmax(240px,420px);gap:16px;margin-top:8px}
+.contact-list a{display:block;padding:20px 22px;border:1px solid var(--line);border-radius:4px;transition:.25s;background:var(--bg)}
+.contact-list a:hover{border-color:var(--gold);box-shadow:0 0 24px rgba(212,175,55,.15)}
+.contact-list small{display:block;color:var(--muted);font-size:.8rem}
+.contact-list span{font-size:1.02rem;word-break:break-all}
+
+footer{padding:32px 0;text-align:center;color:var(--muted);font-size:.85rem}
+
+@media(max-width:640px){
+  nav ul{gap:14px;font-size:.82rem}
+  section{padding:72px 0}
+  .hero .btn+.btn{margin:12px 0 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#home">Kamalisri</a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#work">My Work</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="wrap">
+    <h1>Websites that make your business look premium.</h1>
+    <p>I design and build clean, fast, mobile-friendly websites for businesses, creators and professionals.</p>
+    <a class="btn solid" href="#contact">Contact me</a>
+    <a class="btn" href="#work">See my work</a>
+  </div>
+</header>
+
+<section id="services">
+  <div class="wrap">
+    <h2>Services</h2>
+    <p class="lead">Everything you need to get online and look professional.</p>
+    <div class="grid">
+      <div class="card"><h3>Portfolio website</h3><p>Show your work, skills and story in one elegant page.</p></div>
+      <div class="card"><h3>Business website</h3><p>Home, services, gallery and contact, ready for customers.</p></div>
+      <div class="card"><h3>Landing page</h3><p>One focused page for an offer, event or product.</p></div>
+      <div class="card"><h3>Mobile-friendly design</h3><p>Looks right on every phone, tablet and laptop.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="work" class="work">
+  <div class="wrap">
+    <h2>My Work</h2>
+    <p class="lead">Sample websites I have built. Replace the boxes with your own screenshots and links.</p>
+    <div class="grid">
+      <article class="card">
+        <div class="shot"><img src="abishekart.png" alt="abishekart website screenshot"></div>
+        <h3>abishekart</h3>
+        <p>Video editor portfolio with a hero, My Work video samples and contact section.</p>
+        <a class="link" href="#" target="_blank" rel="noopener">View live site</a>
+      </article>
+      <article class="card">
+        <div class="shot">Add screenshot here</div>
+        <h3>Photographer portfolio</h3>
+        <p>Full-width gallery with booking contact.</p>
+        <a class="link" href="#" target="_blank" rel="noopener">View live site</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <h2>How I work</h2>
+    <p class="lead">A simple four-step process, so you always know what happens next.</p>
+    <ol class="steps">
+      <li><h3>Requirement</h3><p>You tell me what you need and who it is for.</p></li>
+      <li><h3>Design</h3><p>I share a layout and colors for your approval.</p></li>
+      <li><h3>Build</h3><p>I build the site and test it on mobile and desktop.</p></li>
+      <li><h3>Delivery</h3><p>Your site goes live and I hand it over to you.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p class="lead">Tell me about your website idea. I usually reply the same day.</p>
+    <div class="contact-list">
+      <a href="tel:+91XXXXXXXXXX"><small>Kamalisri</small><span>+91 XXXXX XXXXX</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Kamalisri. All rights reserved.</footer>
+
+</body>
+</html>
